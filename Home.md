@@ -97,3 +97,4 @@ Add the image to the file labelled lab0.md. This can be done by simply opening u
 Look at the image in your rough lab0.md file. It should be clear and correctly oriented (not sideways or upside down). Make sure that it is clear.
 Task 5
 Complete the following poll (the poll is anonymous so we won't see who gave a particular answer. We only want to gauge where everyone is in their mathematical study):
+https://web.microsoftstream.com/video/bbbafc91-fe0a-4e24-8581-3c842532d787?referrer=https:%2F%2Fgithub.com%2F
